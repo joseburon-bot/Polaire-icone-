@@ -1,0 +1,9 @@
+{
+  "name": "polaire-hanse-375",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  }
+}
